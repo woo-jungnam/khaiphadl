@@ -1,0 +1,9 @@
+Flask
+streamlit
+pandas
+numpy
+scikit-learn
+mlxtend
+matplotlib
+seaborn
+joblib
